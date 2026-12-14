@@ -54,7 +54,7 @@ Then check again as in step 1.
 | `deploy_website` / `website_status` | `higgsfield website deploy <website_id>` / `higgsfield website status <website_id>` |
 | `list_website_categories` / `list_websites` | `higgsfield website categories` / `higgsfield website list` |
 
-Deploy on the CLI route: clone the repo locally with the data from `repo-access` and copy the site straight into `app/public/`. This replaces the zip, upload and `sandbox_exec` steps. Everything after the unzip in `deploy.md` (renaming `index.html`, the route, metadata, commit, push) stays the same.
+Deploy on the CLI route: clone the repo locally with the data from `repo-access --json` (`repo_url`, `branch`, `username`, `token`). Authenticate clone and push with `git -c http.extraHeader="Authorization: Basic <base64 of username:token>"`, never put the token in the remote URL or print it. Copy the site straight into `app/public/`. This replaces the zip, upload and `sandbox_exec` steps. Everything after the unzip in `deploy.md` (renaming `index.html`, the route, metadata, commit, push) stays the same.
 
 ## If it does not work
 
