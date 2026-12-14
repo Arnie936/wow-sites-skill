@@ -7,7 +7,7 @@ description: Build websites that open on a film and feel like real, converting s
 
 A site made with this skill is wow and clear at once. It opens on moving picture, tells one story about one object, lets the visitor do things that carry real information, uses very few words, and still reads as a working site that would sell. If it is only impressive, or only clear, it has failed.
 
-Images: `nano_banana_3`. Video: `happy_wan` at 1080p. Both on the Higgsfield connector. A model the user names in the request wins.
+Images: `nano_banana_3`. Video: `happy_wan` at 1080p. Both on Higgsfield (CLI or connector). A model the user names in the request wins.
 
 ## Reference files
 
@@ -36,7 +36,7 @@ Read the one the step needs; do not load all of them up front.
 
 ### Before anything: connect Higgsfield
 
-Follow `references/setup.md` at every start, without being asked. If Higgsfield is already connected, this is one free tool call. If not, it walks the user through account, plan (sign-up link: https://higgsfield.ai/s/CCIEEH) and connection.
+Follow `references/setup.md` at every start, without being asked. If Higgsfield is already connected (CLI or connector), this is one free check. If not, it walks the user through account, plan (sign-up link: https://higgsfield.ai/s/CCIEEH) and the CLI setup. On the CLI route, use the command table in `setup.md` wherever the references name a connector tool.
 
 ### 0. Ask for the language
 

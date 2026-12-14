@@ -12,39 +12,37 @@ Mit diesem Skill baut Claude Code komplette Webseiten. Die Bilder kommen von **N
 
 ## Installation
 
-**1. Skill holen**
+Beide Schritte erledigt Claude Code für dich.
 
-macOS / Linux:
+**1. Skill installieren**
 
-```bash
-git clone https://github.com/Arnie936/wow-sites-skill.git
-mkdir -p ~/.claude/skills
-cp -r wow-sites-skill/wow-sites ~/.claude/skills/
+Öffne Claude Code in dem Ordner, in dem deine Webseite entstehen soll, und schick:
+
+```
+Installier den Skill in diesem Projektordner: https://github.com/Arnie936/wow-sites-skill
+
+Falls git nicht installiert ist, installier auch das.
 ```
 
-Windows (PowerShell):
-
-```powershell
-git clone https://github.com/Arnie936/wow-sites-skill.git
-New-Item -ItemType Directory -Force "$env:USERPROFILE\.claude\skills" | Out-Null
-Copy-Item -Recurse wow-sites-skill\wow-sites "$env:USERPROFILE\.claude\skills\"
-```
-
-Soll der Skill nur in einem Projekt gelten, kopierst du den Ordner stattdessen nach `<projekt>/.claude/skills/wow-sites/`.
+Von Hand: Repo klonen und den Ordner `wow-sites` nach `<projekt>/.claude/skills/wow-sites/` kopieren (oder nach `~/.claude/skills/`, dann gilt er in jedem Projekt).
 
 **2. Higgsfield verbinden**
 
-Das kann der Skill beim ersten Start auch selbst: Er prüft die Verbindung, schickt dich bei Bedarf zur Anmeldung und trägt den Server ein. Von Hand geht es so:
+Noch kein Account? Erst hier anlegen: **https://higgsfield.ai/s/CCIEEH**. Dann schick:
 
-```bash
-claude mcp add --transport http --scope user higgsfield https://mcp.higgsfield.ai/mcp
+```
+Richte Higgsfield für mich ein, damit ich von hier aus Bilder und Videos erstellen kann.
+1. Installier die CLI: Führ `npm i -g @higgsfield/cli` aus.
+2. Anmelden: Führ `higgsfield auth login` aus. Die Anmeldung im Browser, der sich dabei öffnet, mache ich selbst.
+3. Installier die Begleit-Skills: Führ `npx skills add higgsfield-ai/skills` aus.
+Sag mir Bescheid, wenn alles bereit ist.
 ```
 
-Danach Claude Code neu starten, `/mcp` eingeben, Higgsfield auswählen, **Authenticate** wählen und im Browser anmelden.
+Der Skill prüft bei jedem Start, ob Higgsfield läuft, und hilft beim Einrichten, falls etwas fehlt. Ein bereits verbundener Higgsfield-Connector (MCP) funktioniert genauso.
 
 **3. Loslegen**
 
-Starte Claude Code in einem leeren Ordner und schreib zum Beispiel:
+Schreib im selben Ordner zum Beispiel:
 
 ```
 Nutze wow-sites und bau mir eine Webseite für eine kleine Bäckerei in Wien,
