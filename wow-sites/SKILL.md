@@ -40,7 +40,7 @@ Follow `references/setup.md` at every start, without being asked. If Higgsfield 
 
 ### 0. Ask for the language
 
-Unless the request already names it, ask one short question once the setup is done: which language the site should be in. Offer German first, then English, then another language. Ask nothing else; the skill decides the rest. The request's own language is not the answer: a German request can want an English site.
+Unless the request already names it, ask one short question once the setup is done: which language the site should be in. Offer German first, then English, then another language. The request's own language is not the answer: a German request can want an English site.
 
 For a German site:
 - `<html lang="de">` and `hyphens: auto` on headlines, so long compound words break on a phone instead of running off the screen.
@@ -49,6 +49,23 @@ For a German site:
 - Fonts must carry ä, ö, ü and ß; read them once in the hero headline at full size.
 - The word budget stays at about 160. German runs longer, so cut harder.
 - German filler is banned too: „revolutionär“, „nahtlos“, „auf das nächste Level“, „ganzheitlich“, „innovativ“.
+
+### 0b. Ask what is missing
+
+Before planning, check the request for these five points. Ask only about the ones it does not answer; if all five are there, ask nothing and start.
+
+1. **What is sold:** the product or service, as concretely as possible.
+2. **The one action:** order, book, call or enquire, plus the detail that makes it work (for example "pre-order until 6 pm for the next morning").
+3. **Real facts:** prices, opening hours, address. Without them you invent fitting ones.
+4. **Images:** should everything be generated, or are there own photos and a logo? If there are, the user puts them in the project folder.
+5. **Look:** light with one accent colour is the default. Dark only if wanted.
+
+Rules:
+- Put all open points in one message, in the user's language, short and numbered. Give the default for each in brackets, so "passt so" or "go" is a full answer. If the language question from step 0 is also open, ask it first in the same message.
+- In Claude Code, the question tool (AskUserQuestion) works well for points 2, 4 and 5, which have fixed options. Points 1 and 3 need free text.
+- One round only. Whatever the user leaves open after the answer, decide yourself with the defaults: invented facts that fit the business, generated images, a light look.
+- In the final report, name every fact you invented (prices, hours, address, names), so the user can replace them before the site goes to real customers.
+- If the user brought photos or a logo, read them before the kit. They win over generated images (see `nb3.md`).
 
 ### 1. Decide the site
 

@@ -49,7 +49,7 @@ Nutze wow-sites und bau mir eine Webseite für eine kleine Bäckerei in Wien,
 die Sauerteigbrot und Zimtschnecken verkauft. Ziel: Vorbestellen.
 ```
 
-Claude fragt zuerst, in welcher Sprache die Seite sein soll. Danach plant es die Seite, erzeugt Bilder und Film, baut alles, prüft es und stellt es online.
+Claude fragt zuerst, in welcher Sprache die Seite sein soll, und einmal gesammelt nach allem, was im Prompt fehlt: Angebot, Zielaktion, echte Fakten wie Preise und Öffnungszeiten, eigene Bilder und Wunsch-Look. Danach plant es die Seite, erzeugt Bilder und Film, baut alles, prüft es und stellt es online.
 
 ## Aufbau
 
