@@ -7,7 +7,7 @@ Mit diesem Skill baut Claude Code komplette Webseiten. Die Bilder kommen von **N
 ## Was du brauchst
 
 - [Claude Code](https://docs.claude.com/en/docs/claude-code/overview)
-- Einen Higgsfield-Account mit Credits (Bilder und Videos kosten Credits)
+- Einen Higgsfield-Account mit Abo, denn Bilder und Videos kosten Credits. Noch keinen? Hier anlegen: **https://higgsfield.ai/s/CCIEEH**
 - `ffmpeg` und Python auf deinem Rechner
 
 ## Installation
@@ -34,11 +34,13 @@ Soll der Skill nur in einem Projekt gelten, kopierst du den Ordner stattdessen n
 
 **2. Higgsfield verbinden**
 
+Das kann der Skill beim ersten Start auch selbst: Er prüft die Verbindung, schickt dich bei Bedarf zur Anmeldung und trägt den Server ein. Von Hand geht es so:
+
 ```bash
 claude mcp add --transport http --scope user higgsfield https://mcp.higgsfield.ai/mcp
 ```
 
-Danach in Claude Code `/mcp` eingeben, Higgsfield auswählen und anmelden.
+Danach Claude Code neu starten, `/mcp` eingeben, Higgsfield auswählen, **Authenticate** wählen und im Browser anmelden.
 
 **3. Loslegen**
 
@@ -57,9 +59,14 @@ Claude fragt zuerst, in welcher Sprache die Seite sein soll. Danach plant es die
 wow-sites/
   SKILL.md              Regeln und Ablauf
   references/
+    setup.md            Higgsfield verbinden, läuft bei jedem Start zuerst
     taste.md            Geschmack: Text, Farbe, Schrift, Bewegung
     effects.md          Katalog mit über 40 Effekten, nach Wirkung sortiert
     nb3.md              Bilder mit Nano Banana 3
     film.md             Film mit Happy Wan, Schnitt und Encoding
     deploy.md           Live stellen auf Higgsfield
 ```
+
+## Hinweis zum Affiliate-Link
+
+Der Anmelde-Link für Higgsfield (`https://higgsfield.ai/s/CCIEEH`) ist ein Referral-Link von mir. Meldest du dich darüber an, bekomme ich eine kleine Provision, für dich entstehen keine Mehrkosten. Du kannst dich genauso direkt bei Higgsfield anmelden, der Skill funktioniert identisch. Danke =)

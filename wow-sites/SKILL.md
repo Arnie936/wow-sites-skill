@@ -15,6 +15,7 @@ Read the one the step needs; do not load all of them up front.
 
 | File | Read it when |
 |---|---|
+| `references/setup.md` | at every start, before anything else |
 | `references/taste.md` | before deciding anything about the site, and again before the final look |
 | `references/effects.md` | choosing the effect for every screen |
 | `references/nb3.md` | before the first image prompt |
@@ -33,9 +34,13 @@ Read the one the step needs; do not load all of them up front.
 
 ## Workflow
 
+### Before anything: connect Higgsfield
+
+Follow `references/setup.md` at every start, without being asked. If Higgsfield is already connected, this is one free tool call. If not, it walks the user through account, plan (sign-up link: https://higgsfield.ai/s/CCIEEH) and connection.
+
 ### 0. Ask for the language
 
-Unless the request already names it, ask one short question before anything else: which language the site should be in. Offer German first, then English, then another language. Ask nothing else; the skill decides the rest. The request's own language is not the answer: a German request can want an English site.
+Unless the request already names it, ask one short question once the setup is done: which language the site should be in. Offer German first, then English, then another language. Ask nothing else; the skill decides the rest. The request's own language is not the answer: a German request can want an English site.
 
 For a German site:
 - `<html lang="de">` and `hyphens: auto` on headlines, so long compound words break on a phone instead of running off the screen.
