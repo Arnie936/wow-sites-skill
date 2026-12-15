@@ -18,7 +18,7 @@ If neither works (command not found, not logged in), go on to step 2.
 
 Ask the user: "Do you already have a Higgsfield account with a plan?"
 
-- **No:** they create the account and plan through this link: **https://higgsfield.ai/s/CCIEEH**. Tell them that the images and the film cost Higgsfield credits, and that a plan is needed for that. Wait until they confirm they are done.
+- **No:** they create the account and plan through this link: **https://higgsfield.ai/ab/bsiify**. Tell them that the images and the film cost Higgsfield credits, and that a plan is needed for that. Wait until they confirm they are done.
 - **Yes:** go straight to step 3.
 
 Give only this one link for sign-up and plan, never another.

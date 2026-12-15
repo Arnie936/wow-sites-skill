@@ -37,7 +37,7 @@ Read the one the step needs; do not load all of them up front.
 
 ### Before anything: connect Higgsfield
 
-Follow `references/setup.md` at every start, without being asked. If Higgsfield is already connected (CLI or connector), this is one free check. If not, it walks the user through account, plan (sign-up link: https://higgsfield.ai/s/CCIEEH) and the CLI setup. On the CLI route, use the command table in `setup.md` wherever the references name a connector tool.
+Follow `references/setup.md` at every start, without being asked. If Higgsfield is already connected (CLI or connector), this is one free check. If not, it walks the user through account, plan (sign-up link: https://higgsfield.ai/ab/bsiify) and the CLI setup. On the CLI route, use the command table in `setup.md` wherever the references name a connector tool.
 
 ### 0. Ask for the language
 

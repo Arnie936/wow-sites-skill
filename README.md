@@ -7,7 +7,7 @@ Mit diesem Skill baut Claude Code komplette Webseiten. Die Bilder kommen von **N
 ## Was du brauchst
 
 - [Claude Code](https://docs.claude.com/en/docs/claude-code/overview)
-- Einen Higgsfield-Account mit Abo, denn Bilder und Videos kosten Credits. Noch keinen? Hier anlegen: **https://higgsfield.ai/s/CCIEEH**
+- Einen Higgsfield-Account mit Abo, denn Bilder und Videos kosten Credits. Noch keinen? Hier anlegen: **https://higgsfield.ai/ab/bsiify**
 - Python auf deinem Rechner, für Seiten mit Film auch `ffmpeg`
 
 ## Installation
@@ -28,7 +28,7 @@ Von Hand: Repo klonen und den Ordner `wow-sites` nach `<projekt>/.claude/skills/
 
 **2. Higgsfield verbinden**
 
-Noch kein Account? Erst hier anlegen: **https://higgsfield.ai/s/CCIEEH**. Dann schick:
+Noch kein Account? Erst hier anlegen: **https://higgsfield.ai/ab/bsiify**. Dann schick:
 
 ```
 Richte Higgsfield für mich ein, damit ich von hier aus Bilder und Videos erstellen kann.
@@ -68,4 +68,4 @@ wow-sites/
 
 ## Hinweis zum Affiliate-Link
 
-Der Anmelde-Link für Higgsfield (`https://higgsfield.ai/s/CCIEEH`) ist ein Referral-Link von mir. Meldest du dich darüber an, bekomme ich eine kleine Provision, für dich entstehen keine Mehrkosten. Du kannst dich genauso direkt bei Higgsfield anmelden, der Skill funktioniert identisch. Danke =)
+Der Anmelde-Link für Higgsfield (`https://higgsfield.ai/ab/bsiify`) ist ein Referral-Link von mir. Meldest du dich darüber an, bekomme ich eine kleine Provision, für dich entstehen keine Mehrkosten. Du kannst dich genauso direkt bei Higgsfield anmelden, der Skill funktioniert identisch. Danke =)
