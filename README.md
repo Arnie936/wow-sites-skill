@@ -8,7 +8,7 @@ Mit diesem Skill baut Claude Code komplette Webseiten. Die Bilder kommen von **N
 
 - [Claude Code](https://docs.claude.com/en/docs/claude-code/overview)
 - Einen Higgsfield-Account mit Abo, denn Bilder und Videos kosten Credits. Noch keinen? Hier anlegen: **https://higgsfield.ai/s/CCIEEH**
-- `ffmpeg` und Python auf deinem Rechner
+- Python auf deinem Rechner, für Seiten mit Film auch `ffmpeg`
 
 ## Installation
 
@@ -49,7 +49,7 @@ Nutze wow-sites und bau mir eine Webseite für eine kleine Bäckerei in Wien,
 die Sauerteigbrot und Zimtschnecken verkauft. Ziel: Vorbestellen.
 ```
 
-Claude fragt zuerst, in welcher Sprache die Seite sein soll, und einmal gesammelt nach allem, was im Prompt fehlt: Angebot, Zielaktion, echte Fakten wie Preise und Öffnungszeiten, eigene Bilder und Wunsch-Look. Danach plant es die Seite, erzeugt Bilder und Film, baut alles, prüft es und stellt es online.
+Claude fragt zuerst, in welcher Sprache die Seite sein soll, und einmal gesammelt nach allem, was im Prompt fehlt: Film mit Happy Wan oder nur Bilder (rund 350–450 gegenüber 30–50 Credits pro Seite), Angebot, Zielaktion, echte Fakten wie Preise und Öffnungszeiten, eigene Bilder und Wunsch-Look. Danach plant es die Seite, erzeugt Bilder und Film, baut alles, prüft es und stellt es online.
 
 ## Aufbau
 
@@ -62,6 +62,7 @@ wow-sites/
     effects.md          Katalog mit über 40 Effekten, nach Wirkung sortiert
     nb3.md              Bilder mit Nano Banana 3
     film.md             Film mit Happy Wan, Schnitt und Encoding
+    layers.md           Nur Bilder: Hero aus Bild-Ebenen (Image Decompose) statt Film
     deploy.md           Live stellen auf Higgsfield
 ```
 

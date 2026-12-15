@@ -20,11 +20,12 @@ Read the one the step needs; do not load all of them up front.
 | `references/effects.md` | choosing the effect for every screen |
 | `references/nb3.md` | before the first image prompt |
 | `references/film.md` | before the first video prompt, and when cutting and encoding |
+| `references/layers.md` | image mode ("ohne Video", "nur Bilder", "images only"): replaces `film.md` |
 | `references/deploy.md` | when the site is built and ready to ship to Supercomputer |
 
 ## The seven rules
 
-1. **Film first.** The first screen is moving picture with something already happening to the product. No preloader, no intro slide, no frozen frame.
+1. **Film first.** The first screen is moving picture with something already happening to the product. No preloader, no intro slide, no frozen frame. In image mode (see `references/layers.md`) this becomes **depth first**: one scene split into layers that scroll and pointer move apart.
 2. **One object, one story.** One subject carries the film and the page; transitions come out of its movement. The film's last frame is the first section.
 3. **Few words, full clarity.** About 160 words in all. No sublines, no labels above headlines, nothing under 12 px. After five seconds the visitor can say what the business is.
 4. **Every screen has a wow effect.** Each screen carries its own named effect from the catalogue, driven by the visitor, and no two screens use the same one. A screen with only text and a picture is unfinished. Each effect also carries a fact, a choice or an action.
@@ -52,8 +53,9 @@ For a German site:
 
 ### 0b. Ask what is missing
 
-Before planning, check the request for these five points. Ask only about the ones it does not answer; if all five are there, ask nothing and start.
+Before planning, check the request for these six points. Ask only about the ones it does not answer; if all six are there, ask nothing and start.
 
+0. **Film or images only:** a scroll film made with Happy Wan, or only Nano Banana 3 images with the layered depth hero from `references/layers.md`? Give the rough cost with it, in Higgsfield credits: with film about 350–450 credits per site (two 1080p films make up most of it), images only about 30–50 credits. Images only is also much faster and needs no ffmpeg. "ohne Video", "nur Bilder" or "images only" in the request answer it. Default: film.
 1. **What is sold:** the product or service, as concretely as possible.
 2. **The one action:** order, book, call or enquire, plus the detail that makes it work (for example "pre-order until 6 pm for the next morning").
 3. **Real facts:** prices, opening hours, address. Without them you invent fitting ones.
@@ -62,8 +64,8 @@ Before planning, check the request for these five points. Ask only about the one
 
 Rules:
 - Put all open points in one message, in the user's language, short and numbered. Give the default for each in brackets, so "passt so" or "go" is a full answer. If the language question from step 0 is also open, ask it first in the same message.
-- In Claude Code, the question tool (AskUserQuestion) works well for points 2, 4 and 5, which have fixed options. Points 1 and 3 need free text.
-- One round only. Whatever the user leaves open after the answer, decide yourself with the defaults: invented facts that fit the business, generated images, a light look.
+- In Claude Code, the question tool (AskUserQuestion) works well for points 0, 2, 4 and 5, which have fixed options. Put point 0 first, because it decides the most. Points 1 and 3 need free text.
+- One round only. Whatever the user leaves open after the answer, decide yourself with the defaults: film, invented facts that fit the business, generated images, a light look.
 - In the final report, name every fact you invented (prices, hours, address, names), so the user can replace them before the site goes to real customers.
 - If the user brought photos or a logo, read them before the kit. They win over generated images (see `nb3.md`).
 
@@ -84,6 +86,8 @@ Follow `references/nb3.md`.
 3. Look at every result before using it. Two rounds per asset at most, then change the design.
 
 ### 3. The film (Happy Wan)
+
+In image mode, skip this step and build the layered hero from `references/layers.md` instead.
 
 Follow `references/film.md`. Always 1080p, a 16:9 and a 9:16 version, submitted together. Accept a take only if it is continuous, starts almost still and ends on the product alone on the brand colour. Cut on real scene changes, re-encode to H.264 with short keyframe intervals, make posters and the opening loop.
 

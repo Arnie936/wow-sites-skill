@@ -36,7 +36,7 @@ Then check again as in step 1.
 ## 4. Models and tools on the machine
 
 - Read the live schema of `nano_banana_3` and `happy_wan` (`models_explore` action `get`, or `higgsfield model get <model>`). If one is missing, tell the user and ask which Higgsfield model to use instead. Live values win over the numbers in `nb3.md` and `film.md`.
-- Run `ffmpeg -version` and `python --version` (or `python3`). If one is missing, ask before installing: Windows `winget install Gyan.FFmpeg`, macOS `brew install ffmpeg`, Linux `sudo apt install ffmpeg`.
+- Run `ffmpeg -version` and `python --version` (or `python3`). ffmpeg is only needed for a site with film; in image mode skip it. If one is missing, ask before installing: Windows `winget install Gyan.FFmpeg`, macOS `brew install ffmpeg`, Linux `sudo apt install ffmpeg`.
 
 ## Working on the CLI route
 
